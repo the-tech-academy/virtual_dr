@@ -1,21 +1,46 @@
-This is the repository for the HTML & CSS Course drill.
+# Virtual Doctor — HTML and CSS Course Fork
 
-Instructions:
+## Project Overview
 
-1. Sign in to your personal GitHub profile.
+This repository is a personal fork of [The Tech Academy's `virtual_dr` course exercise](https://github.com/the-tech-academy/virtual_dr). It is an educational HTML and CSS practice page, not a production healthcare service.
 
-2. Fork the project found here: https://github.com/the-tech-academy/virtual_dr, (this is The Tech Academy’s GitHub repository), this will give you your own separate version of the repository on your own GitHub account. Make a clone of the project files from your new fork.
+## Features
 
-3. Click the “Clone or download” button and then the “Open in Desktop” link to open GitHub’s Desktop application.
+- A static themed web page in `virtual_dr.html`.
+- Local CSS stylesheets and social-media image assets.
+- A course exercise for practising web page presentation.
 
-4. From GitHub’s Desktop application, enter the local directory where you would like to paste the cloned repository into.
+## Technologies Used
 
-5. Navigate into the local directory of the repository you just created to begin editing the HTML file (virtual_dr.html).
+- HTML
+- CSS
+- Local image assets
+- Git and GitHub fork workflow
 
-6. Change the heading “COMING SOON” to “AVAILABLE.”
+## Screenshots
 
-7. Commit the change to your local repository.
+_Screenshot placeholder: add a screenshot of the course exercise page here._
 
-8. Push your local changes to your remote fork by clicking the push to origin button. Then click the "Branch" tab and click "Create Pull Request".
+## Installation Instructions
 
-9. Inform an Instructor that you have completed this exercise.
+No package installation is required. Clone this fork and open `virtual_dr.html` in a modern browser. Keep the local image and stylesheet paths unchanged.
+
+## Usage Instructions
+
+Open `virtual_dr.html` to view the static page and inspect `company.css`, `frameworks.css`, and `Site.css` to explore its styling.
+
+## Skills Demonstrated
+
+- Editing and styling a static HTML page.
+- Organizing local assets and stylesheets.
+- Practising the GitHub fork, clone, commit, and push workflow.
+
+## Lessons Learned
+
+Working in a fork provides practice making a focused change while preserving a link to the original course repository and its learning context.
+
+## Future Improvements
+
+- Add a short explanation of the specific changes made for the course exercise.
+- Improve small-screen layout and keyboard navigation.
+- Replace generic coursework imagery with appropriately licensed project-specific assets.
